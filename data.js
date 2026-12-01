@@ -265,6 +265,186 @@ const CONTENT = [
 
 ];
 
+
+/* ===================== SETS 9-15 (more practice) ===================== */
+CONTENT[0].push(
+  { name: "More short a", w: "bad cap lap rag tap wag yak ant gas pan",
+    s: ["A [cap] covers your head.", "A dog can [wag] its tail.", "An [ant] is a tiny insect.", "Fry the egg in a [pan]."] },
+  { name: "More short e", w: "gem hem let peg yet den fed keg elf egg",
+    s: ["A [gem] shines like a jewel.", "A fox lives in a [den].", "Please [let] me help you.", "Mom [fed] the baby."] },
+  { name: "More short i", w: "bib dip fig hid hit pit rip tin tip ink",
+    s: ["A baby wears a [bib].", "A [fig] is a sweet fruit.", "Please [dip] the bread in the soup.", "Seal the cookies in a [tin]."] },
+  { name: "More short o", w: "cob fog hog jog rod rob sob tot cod pod",
+    s: ["A [hog] is a big pig.", "Dad likes to [jog] in the morning.", "A pea [pod] holds little green peas.", "[Fog] makes it hard to see the road."] },
+  { name: "More short u", w: "bud cub dug fur hum mug pug sub tug rut",
+    s: ["A bear [cub] is a baby bear.", "I drink milk from a [mug].", "A [pug] is a small dog.", "A cat has soft [fur]."] },
+  { name: "Mixed short vowels", w: "sad mad fix wax dim hut gut mom tan ram",
+    s: ["Dad can [fix] the broken chair.", "Bees make [wax] in the hive.", "A small [hut] stands near the river.", "The lamp is [dim], so I cannot read well."] },
+  { name: "Review mix", w: "cat pen pig dog sun fox web pup bus jet",
+    s: ["The [pup] licked my face.", "A [fox] has a bushy tail.", "A [web] catches flies.", "Ride the [bus] to town."] }
+);
+CONTENT[1].push(
+  { name: "Silent letters", w: "knee knot knit know write wrap wrist wrong lamb comb",
+    s: ["I bend my [knee] when I sit.", "Tie a [knot] in the rope.", "I [write] with a pencil.", "A [lamb] is a baby sheep."] },
+  { name: "ph tch dge", w: "phone photo dolphin catch match watch patch badge bridge fudge",
+    s: ["I call my aunt on the [phone].", "Take a [photo] with the camera.", "Cross the [bridge] to reach the other side.", "Look at your [watch] to tell the time."] },
+  { name: "More l-blends", w: "block blink climb clip cloth glove plum plug slide slim",
+    s: ["I [climb] the tall tree.", "Wear a [glove] on your hand.", "Eat a sweet [plum].", "A child goes down the [slide]."] },
+  { name: "More r-blends", w: "bread brave dress drink grass grin prize track truck crib",
+    s: ["Spread jam on the [bread].", "Cows eat [grass].", "A [truck] carries heavy loads.", "Wear a [dress] to the party."] },
+  { name: "More s-blends", w: "skate sky smoke spoon spider stamp stick storm sweet swing",
+    s: ["Eat soup with a [spoon].", "A [spider] has eight legs.", "Put a [stamp] on the letter.", "Dark clouds bring a [storm]."] },
+  { name: "More end blends", w: "band bank camp fist list mask ramp sand wind lost",
+    s: ["I keep my money in the [bank].", "We build a castle with [sand].", "The [wind] blows the kite.", "Make a [list] of things to buy."] },
+  { name: "Three-letter blends", w: "string stripe street strong spring spray splash screen scrub scratch",
+    s: ["We walk along the [street].", "Flowers bloom in [spring].", "The kite is tied to a [string].", "The child will [splash] in the puddle."] }
+);
+CONTENT[2].push(
+  { name: "u_e words", w: "cute huge tube rule flute tune cube mule fuse use",
+    s: ["A kitten is [cute].", "An elephant is [huge].", "Toothpaste comes in a [tube].", "Follow the [rule] and be kind."] },
+  { name: "ew ue ui", w: "new few blew chew glue true fruit suit juice cruise",
+    s: ["A mango is a sweet [fruit].", "Orange [juice] is sweet and cold.", "The wind [blew] my hat away.", "A man wears a [suit] to work."] },
+  { name: "ow and ou sounds", w: "down brown clown crown flower tower owl mouth south loud", sort: ["ow", "ou"],
+    s: ["The [clown] makes children laugh.", "The king wears a [crown].", "Open your [mouth] and say aah.", "An [owl] hoots at night."] },
+  { name: "air and are", w: "hair chair stair pair care share square fair dare scare",
+    s: ["Comb your [hair].", "Sit on a [chair].", "A [pair] of socks has two socks.", "Climb the [stair] one step at a time."] },
+  { name: "ear and eer", w: "ear near hear year dear deer cheer steer peer fear",
+    s: ["A [deer] has antlers.", "Wash behind your [ear].", "Crowds [cheer] for the winning team.", "A new [year] begins in January."] },
+  { name: "Soft c and g", w: "city race rice mice face dance fence giant giraffe gentle",
+    s: ["A [giraffe] has a long neck.", "We eat [rice] with fish.", "Mom built a [fence] around the garden.", "Children [dance] at the party."] },
+  { name: "Review long vowels", w: "kite boat tree moon rain snow night cake coat bird",
+    s: ["A [kite] flies high in the windy sky.", "The [boat] floats on the water.", "An umbrella keeps us dry in the [rain].", "The [moon] glows at night."] }
+);
+CONTENT[3].push(
+  { name: "Family and home", w: "fam-i-ly moth-er fa-ther grand-ma grand-pa broth-er un-cle kitch-en bed-room gar-den",
+    s: ["My [grandma] tells me stories.", "We cook in the [kitchen].", "My [uncle] is my father's brother.", "We grow vegetables in the [garden]."] },
+  { name: "Transport", w: "jeep-ney tri-cy-cle bi-cy-cle mo-tor-bike hel-i-cop-ter air-plane steam-boat am-bu-lance cap-tain pas-sen-ger",
+    s: ["The [jeepney] carries many passengers.", "A [helicopter] can land on a roof.", "The [ambulance] rushes to the hospital.", "A [bicycle] has two wheels."] },
+  { name: "Clothes", w: "sweat-er jack-et slip-per san-dal um-brel-la but-ton ear-ring neck-lace shoul-der el-bow",
+    s: ["Wear a [jacket] when it is cold.", "Open the [umbrella] when it rains.", "Slide your foot into a [slipper].", "She wore a pretty [necklace]."] },
+  { name: "Time words", w: "week-end yes-ter-day to-mor-row af-ter-noon mid-night sun-set sun-rise ev-ery-day mo-ment cal-en-dar",
+    s: ["[Yesterday] is the day before today.", "We will visit Lola [tomorrow].", "School ends in the [afternoon].", "The clock strikes twelve at [midnight]."] },
+  { name: "At the beach", w: "sea-shell star-fish sea-weed jel-ly-fish life-guard sail-boat sun-screen sand-cas-tle sea-horse beach-ball",
+    s: ["A [starfish] has five arms.", "Put on [sunscreen] before swimming.", "The [lifeguard] watches the swimmers.", "We build a [sandcastle] on the beach."] },
+  { name: "Describing words", w: "hun-gry thirs-ty sleep-y love-ly dan-ger-ous won-der-ful kind-ness hap-pi-ness bor-ing ter-ri-ble",
+    s: ["I am [thirsty], so I drink water.", "A tiger is [dangerous].", "It is a [lovely] day for a picnic.", "The [sleepy] baby yawned."] },
+  { name: "Places", w: "mar-ket cin-e-ma mu-se-um phar-ma-cy ba-ran-gay vil-lage air-port bak-er-y su-per-mar-ket chap-el",
+    s: ["We buy fish at the [market].", "Medicine is sold at the [pharmacy].", "The [airport] is where planes land.", "We saw old things in the [museum]."] }
+);
+CONTENT[4].push(
+  { name: "Sight words 9", w: "right left both each many much more most only own",
+    s: ["Raise your right hand.", "Both of them are here.", "Each pupil has one book.", "Many pupils read more books."] },
+  { name: "Sight words 10", w: "found give good keep kind know land large learn little",
+    s: ["I found a little kitten.", "Please give me a good book.", "Keep learning and be kind.", "We know the large land."] },
+  { name: "Sight words 11", w: "once open over page part place point sentence set start",
+    s: ["Open the page and start reading.", "Read it once, then point to each word.", "Put the set of pencils over there.", "Each part of the place is clean."] },
+  { name: "Sight words 12", w: "state study such take tell three try turn until use",
+    s: ["Study the text and try again.", "Take turns until you finish.", "Tell me three things you use at school.", "State your name in such a way."] },
+  { name: "Sight words 13", w: "wait walk want watch word work year young yellow window",
+    s: ["Wait here and watch the yellow bird.", "I want to walk to work.", "Learn one new word every year.", "The young child looked through the window."] },
+  { name: "Sight words 14", w: "away back best better bring brought clean carry draw drink",
+    s: ["Bring your best work back.", "Carry the clean cup away.", "Draw a picture and drink water.", "She brought a better pencil."] },
+  { name: "Sight words 15", w: "eight eleven four five fall far fast funny full gave",
+    s: ["Four plus four is eight.", "The funny clown lives far away.", "He gave me a full cup.", "Run fast and do not fall."] }
+);
+CONTENT[5].push(
+  { name: "Weather words",
+    syn: "damp=moist|chilly=cool|freezing=icy|scorching=burning|foggy=misty|windy=breezy",
+    ant: "rainy=sunny|humid=dry|bright=dim|cool=warm|clear=cloudy|breezy=still",
+    def: "typhoon=a very strong storm with heavy rain and wind|forecast=a report of the weather to come|flood=water covering land that is usually dry|temperature=how hot or cold something is|humidity=wetness in the air|drizzle=very light rain",
+    s: ["The [forecast] says it will rain tomorrow.", "A [typhoon] brought strong winds and heavy rain.", "The river overflowed and caused a [flood].", "A [drizzle] wet the ground only a little."] },
+  { name: "Food words",
+    syn: "tasty=delicious|hungry=starving|snack=bite|plate=dish|chop=cut|stir=mix",
+    ant: "sweet=sour|fresh=rotten|raw=cooked|hot=chilled|salty=bland|crispy=soggy",
+    def: "ingredient=one of the foods used to make a dish|recipe=instructions for cooking a dish|nutritious=full of things that keep the body healthy|appetite=the wish to eat|leftover=food that is not eaten and is kept for later|marinate=soak food in sauce before cooking",
+    s: ["Follow the [recipe] step by step.", "Sugar is one [ingredient] in the cake.", "Fruits and vegetables are [nutritious].", "We kept the [leftover] rice for breakfast."] },
+  { name: "Travel words",
+    syn: "trip=journey|tourist=traveler|hotel=inn|path=trail|far=distant|near=close",
+    ant: "arrive=depart|enter=exit|up=down|forward=backward|inside=outside|east=west",
+    def: "passport=a book that lets you travel to other countries|luggage=bags and suitcases for a trip|destination=the place you are going to|souvenir=something you keep to remember a trip|itinerary=a plan of the places you will visit|harbor=a safe place where ships stay",
+    s: ["Show your [passport] at the airport.", "Our [destination] is Baguio.", "I bought a [souvenir] for my friend.", "Pack your [luggage] the night before."] },
+  { name: "Community words",
+    syn: "help=assist|neighbor=resident|rule=law|safe=secure|protect=defend|choose=select",
+    ant: "public=private|obey=disobey|peace=war|rich=poor|build=destroy|leader=follower",
+    def: "election=choosing leaders by voting|barangay=the smallest government unit in the Philippines|volunteer=a person who helps without pay|ordinance=a local law|census=a count of the people in a place|donation=a gift given to help others",
+    s: ["People vote in an [election] to choose leaders.", "A [volunteer] helps clean the river for free.", "The town passed an [ordinance] against littering.", "The [census] counts how many people live here."] },
+  { name: "Science words",
+    syn: "tool=instrument|scientist=researcher|discover=find|invent=create|study=examine|change=alter",
+    ant: "solid=liquid|float=sink|expand=shrink|natural=artificial|melt=freeze|strong=weak",
+    def: "magnet=an object that pulls iron toward it|vapor=water as a gas|organism=any living thing|molecule=a tiny group of atoms|fossil=the remains of a plant or animal from long ago|friction=the rubbing force that slows moving things",
+    s: ["A [magnet] sticks to the refrigerator door.", "A scientist found a [fossil] of a dinosaur.", "Rubbing your hands makes heat because of [friction].", "A plant is a living [organism]."] },
+  { name: "Money words",
+    syn: "buy=purchase|cheap=inexpensive|price=cost|shop=store|customer=buyer|seller=vendor",
+    ant: "spend=save|earn=lose|profit=loss|wholesale=retail|borrow=lend|deposit=withdraw",
+    def: "change=money returned after paying|receipt=a paper that shows what you bought|discount=a lower price|bargain=something bought at a good price|currency=the money used in a country|wallet=a small case for carrying money",
+    s: ["The cashier gave me [change].", "Keep the [receipt] as proof of payment.", "The shirt has a ten percent [discount].", "The peso is the [currency] of the Philippines."] },
+  { name: "Reading and writing",
+    syn: "story=tale|author=writer|picture=image|title=name|end=conclusion|poem=verse",
+    ant: "fiction=nonfiction|beginning=ending|clear=confusing|long=short|boring=exciting|serious=funny",
+    def: "paragraph=a group of sentences about one idea|metaphor=saying something is something else to compare|theme=the big message of a story|moral=the lesson of a story|biography=a true story of a person's life|plot=the events that happen in a story",
+    s: ["A [paragraph] begins on a new line.", "A [biography] tells about a real person's life.", "The [plot] tells what happens first, next and last.", "“Time is gold” is a [metaphor]."] }
+);
+CONTENT[6].push(
+  { name: "The Little Mango Tree", art: "🥭🌱🌳🧒",
+    p: "Lito planted a mango seed behind his house. Every morning he watered it and pulled out the weeds. After a month, a tiny green shoot pushed through the soil. Lito was so happy that he showed it to his sister. Years later, the tree was tall and full of yellow mangoes. Lito shared the fruit with all his neighbors.",
+    q: ["What did Lito plant?|A mango seed|A rose|A coconut|0", "What did he do every morning?|Watered it and pulled out weeds|Played games|Cut it|0", "What appeared after a month?|A tiny green shoot|Yellow mangoes|A bird|0", "What happened years later?|The tree was tall and full of mangoes|The tree died|The seed was lost|0", "What did Lito do with the fruit?|Shared it with neighbors|Sold it all|Threw it away|0"] },
+  { name: "A Day at the Market", art: "🛒🐟🍍👧",
+    p: "Mama and Rina went to the market early in the morning. They bought fish, rice and fresh vegetables. A seller offered Rina a sample of sweet pineapple. Mama bargained politely and got a lower price on the fish. On the way home, Rina carried the light bag of vegetables. She felt proud to help.",
+    q: ["When did they go to the market?|Early in the morning|At midnight|After lunch|0", "What did they buy?|Fish, rice and vegetables|Toys|Shoes|0", "What did the seller offer Rina?|A sample of pineapple|A toy|A shirt|0", "How did Mama get a lower price?|She bargained politely|She shouted|She ran away|0", "How did Rina feel at the end?|Proud to help|Angry|Bored|0"] },
+  { name: "The Honest Fisherman", art: "🎣💍🐟🏘️",
+    p: "Mang Tomas was a poor fisherman. One day, his net caught a gold ring instead of a fish. He could have sold it for money, but he saw a name carved inside. He asked around the village until he found the owner, a teacher named Rosa. She cried happily and offered him a reward. Mang Tomas smiled and said, “Being honest is my real treasure.”",
+    q: ["What did Mang Tomas catch in his net?|A gold ring|A big fish|A boot|0", "How did he find the owner?|He saw a name carved inside|He guessed|A friend told him|0", "Who owned the ring?|A teacher named Rosa|A fisherman|A doctor|0", "What did the owner offer him?|A reward|A boat|A job|0", "What did Mang Tomas call his real treasure?|Being honest|Gold|Fish|0"] },
+  { name: "From Seed to Plant", art: "🌱☀️💧🌸",
+    p: "A seed needs water, warmth and air to begin to grow. First, the seed soaks up water and swells. Next, a tiny root grows down into the soil. Then a shoot grows up toward the light. Leaves open and make food from sunlight. In time, the plant grows flowers, and the flowers make new seeds.",
+    q: ["What does a seed need to grow?|Water, warmth and air|Only light|Only sand|0", "What grows down first?|A tiny root|A leaf|A flower|0", "What grows up toward the light?|A shoot|A rock|A seed|0", "What do leaves make from sunlight?|Food|Water|Soil|0", "What do the flowers make?|New seeds|Rain|Roots|0"] },
+  { name: "Pablo and the Typhoon", art: "🌀🏫🔦🌤️",
+    p: "A strong typhoon was coming, so Pablo's family got ready. Father tied the roof with ropes and Mother packed a bag with food, water and a flashlight. Pablo helped his little sister put on her raincoat. When the wind became too strong, the family went to the evacuation center in the school. They stayed safe, and the next morning the sun came out. The neighbors helped each other clean up.",
+    q: ["How did Father prepare the house?|He tied the roof with ropes|He painted it|He sold it|0", "What did Mother pack?|Food, water and a flashlight|Toys|Books|0", "Where did the family go?|The evacuation center in the school|The market|The beach|0", "What happened the next morning?|The sun came out|It snowed|The typhoon returned|0", "What did the neighbors do?|Helped each other clean up|Went away|Argued|0"] },
+  { name: "Why Plants Matter", art: "🌳🍚🐦🌍",
+    p: "Plants are important to every living thing. They make oxygen, the air we need to breathe. They give us food such as rice, corn and vegetables. Trees give shade, wood and homes for birds. Plant roots hold the soil so it does not wash away during heavy rain. When we plant trees, we help our planet.",
+    q: ["What gas do plants make?|Oxygen|Smoke|Steam|0", "Which is a food from plants?|Rice|Fish|Milk|0", "What do roots do?|Hold the soil|Make noise|Drink coffee|0", "What do trees give birds?|Homes|Toys|Money|0", "What is the main idea?|Plants are important to living things|Birds are small|Rice is white|0"] },
+  { name: "The Spelling Bee", art: "🐝📝👏🏆",
+    p: "Carla was nervous about the spelling bee. She practiced her words every night for two weeks. On the big day, the teacher said the word “beautiful.” Carla took a deep breath and spelled it slowly, letter by letter. The class clapped when she got it right. She did not win first place, but she was proud of her hard work.",
+    q: ["How did Carla feel before the spelling bee?|Nervous|Sleepy|Angry|0", "How long did she practice?|Two weeks|Two days|Two years|0", "What word did the teacher say?|Beautiful|Wonderful|Careful|0", "What did the class do when she was right?|Clapped|Left|Slept|0", "Why was she proud?|Of her hard work|She won first place|She cheated|0"] }
+);
+CONTENT[7].push(
+  { name: "Disaster readiness", art: "🌀🎒🔦🏫",
+    w: "dis-as-ter ev-ac-u-a-tion pre-pared-ness e-mer-gen-cy earth-quake ty-phoon res-cue shel-ter",
+    s: ["Prepare an [emergency] kit with water and a flashlight.", "During an [earthquake], drop, cover and hold on.", "The family went to a [shelter] during the typhoon.", "[Evacuation] means leaving a dangerous place quickly."],
+    p: "The Philippines lies in the Pacific Ring of Fire and is visited by about twenty typhoons every year. Because of this, preparedness is important. Families should prepare a go-bag with water, food, a flashlight, a radio and important papers. They should also know the nearest evacuation center and practice earthquake drills. During a quake, the rule is drop, cover and hold on. Being ready saves lives.",
+    q: ["Why is preparedness important in the Philippines?|The country faces typhoons and earthquakes|It never rains|It has no volcanoes|0", "What should a go-bag include?|Water, food and a flashlight|Toys and candy|Only clothes|0", "What is the rule during an earthquake?|Drop, cover and hold on|Run to the top floor|Stand by a window|0", "What does the passage say being ready does?|Saves lives|Costs money|Wastes time|0"] },
+  { name: "Government and rights", art: "🏛️🗳️📜🤝",
+    w: "con-sti-tu-tion pres-i-dent gov-er-nor coun-cil-or e-lec-tion law-mak-er jus-tice priv-i-lege",
+    s: ["The [constitution] is the highest law of the land.", "The [president] is the leader of the country.", "A [governor] leads a province.", "Citizens vote during an [election]."],
+    p: "Every Filipino child has rights. The Constitution and the law protect the right to education, to health care and to be safe from harm. But rights come with responsibilities. A pupil has the right to learn, and also the duty to respect classmates and follow school rules. A good citizen knows both. When everyone does their part, the community becomes fair and peaceful.",
+    q: ["What do the Constitution and the law protect?|Children's rights|Only adults|Only toys|0", "Which is a pupil's duty?|Respect classmates and follow rules|Skip class|Break rules|0", "What comes with rights?|Responsibilities|Prizes|Holidays|0", "What happens when everyone does their part?|The community becomes fair and peaceful|Nothing changes|There is more trouble|0"] },
+  { name: "Careers", art: "👩‍⚕️👷🧑‍🌾💻",
+    w: "pro-fes-sion-al ar-chi-tect sci-en-tist jour-nal-ist pro-gram-mer ac-count-ant tech-ni-cian ca-reer",
+    s: ["A [journalist] reports the news.", "An [architect] designs buildings.", "A [scientist] performs experiments.", "A [programmer] writes code for computers."],
+    p: "Many Grade 6 pupils already dream of their future careers. A doctor studies medicine for many years. A teacher learns how to guide children. A farmer learns about soil and seasons. Whatever job you choose, you need good reading skills, honesty and the willingness to learn. Start building these skills today.",
+    q: ["What do all careers need?|Good reading skills, honesty and willingness to learn|Only money|Only luck|0", "What does a doctor study?|Medicine|Fishing|Music|0", "What does a farmer learn about?|Soil and seasons|Computers|Airplanes|0", "When should you start building these skills?|Today|Never|After retirement|0"] },
+  { name: "Geography", art: "🗺️🏝️🧭🌏",
+    w: "ar-chi-pel-a-go lat-i-tude con-ti-nent pen-in-su-la ge-og-ra-phy ter-ri-to-ry pop-u-la-tion cap-i-tal",
+    s: ["The Philippines is an [archipelago] of more than seven thousand islands.", "Asia is the largest [continent].", "Manila is the [capital] of the Philippines.", "The [population] is the number of people living in a place."],
+    p: "The Philippines is an archipelago in Southeast Asia made up of more than seven thousand islands. It is divided into three main island groups: Luzon, Visayas and Mindanao. Because it lies near the equator, the weather is warm all year, with a rainy season and a dry season. The country has rich seas, forests and mountains, which is why protecting nature is important.",
+    q: ["How many islands does the Philippines have?|More than seven thousand|About seventy|About seven|0", "What are the three main island groups?|Luzon, Visayas and Mindanao|Asia, Africa and Europe|North, South and East|0", "Why is the weather warm all year?|It lies near the equator|It is in the Arctic|It is underground|0", "Which seasons does it have?|Rainy and dry|Snowy and icy|Only autumn|0"] },
+  { name: "Music and arts", art: "🎵🎨🪘💃",
+    w: "mu-si-cian in-stru-ment or-ches-tra mel-o-dy rhy-thm pho-tog-ra-pher sculp-ture com-pos-er",
+    s: ["A [composer] writes music.", "The [orchestra] has violins, drums and horns.", "A [sculpture] is made of stone, clay or metal.", "A [melody] is a tune you can hum."],
+    p: "Music and art are found in every culture. In the Philippines, children learn folk songs such as “Bahay Kubo” and dances like the tinikling, where dancers hop between bamboo poles. Painters use color to tell stories, and sculptors shape clay into figures. The arts help us express feelings that are hard to say in words. They also bring people together.",
+    q: ["In the tinikling, where do dancers hop?|Between bamboo poles|On the sand|On chairs|0", "What do painters use to tell stories?|Color|Sound|Wind|0", "What do the arts help us express?|Feelings|Taxes|Weather|0", "What do the arts do for people?|Bring them together|Make them argue|Keep them apart|0"] },
+  { name: "Space", art: "🚀🌙🔭🪐",
+    w: "so-lar a-stron-o-my tel-e-scope sat-el-lite or-bit as-tro-naut at-mos-phere me-te-or",
+    s: ["An [astronaut] travels in a spaceship.", "A [telescope] helps us see faraway stars.", "The Earth moves in an [orbit] around the sun.", "A [satellite] circles the Earth."],
+    p: "Earth is one of eight planets that travel around the sun. It takes Earth 365 days, or one year, to complete one orbit. The moon moves around Earth and reflects the light of the sun. Scientists use telescopes and satellites to study space. Astronauts have walked on the moon, and robots have explored Mars. Space reminds us how special our home planet is.",
+    q: ["How many planets orbit the sun?|Eight|Two|Eighty|0", "How long does Earth take to orbit the sun?|365 days|One day|One hour|0", "What do scientists use to study space?|Telescopes and satellites|Spoons|Kites|0", "Where have robots explored?|Mars|The sea|The kitchen|0"] },
+  { name: "Good values", art: "💖🎤🌟💪",
+    w: "in-teg-ri-ty com-pas-sion per-se-ver-ance grat-i-tude hu-mil-i-ty cour-age ex-cel-lence hon-es-ty",
+    s: ["[Gratitude] means being thankful.", "[Compassion] is caring about people who are suffering.", "[Perseverance] means not giving up even when it is hard.", "[Honesty] is telling the truth."],
+    p: "Jose wanted to join the school choir, but he was afraid of singing alone. He practiced every afternoon, even when he made mistakes. His teacher told him, “Perseverance means trying again and again.” On audition day, his voice shook at first, but he did not stop. At last, he was chosen for the choir. Jose learned that courage is not the absence of fear but the choice to keep going.",
+    q: ["Why did Jose practice?|To join the choir|To win a race|To avoid class|0", "What does perseverance mean?|Trying again and again|Giving up|Sleeping|0", "What happened on audition day?|He was chosen for the choir|He quit|He forgot the song|0", "What did Jose learn?|Courage is choosing to keep going|Fear is bad|Singing is easy|0"] }
+);
+
 /* Pictures shown with words (add more any time: word:"emoji") */
 const PICS = {
   cat:"🐱",hat:"🎩",map:"🗺️",bag:"👜",can:"🥫",van:"🚐",bed:"🛏️",pen:"🖊️",hen:"🐔",net:"🥅",web:"🕸️",leg:"🦵",jet:"✈️",
@@ -286,6 +466,16 @@ const PICS = {
   engineer:"👷",firefighter:"🧑‍🚒",pilot:"🧑‍✈️",river:"🏞️",mountain:"⛰️",rainbow:"🌈",volcano:"🌋",forest:"🌲",flower:"🌸",
   thunder:"⛈️",sunshine:"🌞",ocean:"🌊",dancing:"💃",running:"🏃"
 };
+
+Object.assign(PICS, {
+  ant:"🐜",cap:"🧢",pan:"🍳",gem:"💎",egg:"🥚",elf:"🧝",ink:"🖋️",hog:"🐗",pod:"🫛",pug:"🐶",mug:"☕",cub:"🐻",hut:"🛖",ram:"🐏",
+  knee:"🦵",lamb:"🐑",phone:"📱",photo:"📸",watch:"⌚",bridge:"🌉",glove:"🧤",bread:"🍞",dress:"👗",truck:"🚚",skate:"⛸️",
+  spoon:"🥄",spider:"🕷️",bank:"🏦",mask:"😷",wind:"💨",clown:"🤡",crown:"👑",owl:"🦉",tower:"🗼",fruit:"🍎",juice:"🧃",
+  chair:"🪑",deer:"🦌",ear:"👂",giraffe:"🦒",city:"🏙️",face:"😀",mice:"🐭",
+  family:"👪",garden:"🌻",bicycle:"🚲",helicopter:"🚁",ambulance:"🚑",airplane:"✈️",tricycle:"🛺",motorbike:"🏍️",
+  umbrella:"☂️",jacket:"🧥",sandal:"🩴",necklace:"📿",cinema:"🎬",museum:"🏛️",airport:"🛫",sailboat:"⛵",seashell:"🐚",
+  rain:"🌧️"
+});
 
 /* Small picture banners above passages (only used where listed) */
 const ART = {};

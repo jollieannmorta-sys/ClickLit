@@ -27,7 +27,7 @@ const LEVELS = (function () {
   const plain = s => s.replace(/-/g, "");
   const CHUNKS = {
     2: ["sh", "ch", "th", "wh", "ck", "ng", "nk"],
-    3: ["igh", "ai", "ay", "ee", "ea", "oa", "ow", "ie", "oe", "oo", "ou", "oi", "oy", "aw", "ar", "or", "er", "ir", "ur", "sh", "ch", "th"]
+    3: ["igh", "ear", "eer", "air", "are", "ai", "ay", "ee", "ea", "oa", "ow", "ie", "oe", "oo", "ou", "oi", "oy", "aw", "ew", "ue", "ui", "ar", "or", "er", "ir", "ur", "sh", "ch", "th"]
   };
   function partsOf(word, lv) {
     if (word.includes("-")) return word.split("-");
