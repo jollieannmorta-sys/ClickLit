@@ -1,7 +1,7 @@
 # ClickLit: Clicking Toward Literacy
 by **Teacher Jollie** · Froilan E. Lopez Elementary School, Tayabas City
 
-One reading site with **8 levels × 15 sets = 120 sets** (772 activities). Every word or sentence has a **Listen** button and a **🎤 mic check**.
+One reading site with **8 levels, 180 sets** (1,087 activities): Levels 1–4 have 15 sets each and Levels 5–8 have 30 sets each. Every word or sentence has a **Listen** button and a **🎤 mic check**.
 
 | Level | Topic |
 |---|---|
